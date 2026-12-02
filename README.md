@@ -1,43 +1,26 @@
-# riceandcode
+# Hi, I'm riceandcode
 
-> Learning velocity and project potential.
+Computer science student building practical applications while learning software engineering.
 
+## Featured projects
 
-Hi, I'm **riceandcode**.
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/hero?username=riceandcode&theme=satan&mode=light" />
-    <img src="https://www.gitskins.com/api/section/hero?username=riceandcode&theme=satan" alt="riceandcode hero section" />
-  </picture>
-</p>
+| Project | What it explores |
+| --- | --- |
+| [FlowTune](https://github.com/riceandcode/Flow-Tune) | Python desktop music widget and media controls |
+| [EcoSort AI](https://github.com/riceandcode/CHE_CA) | Machine-learning waste classification with Streamlit |
+| [NIRMAAN](https://github.com/riceandcode/NEW) | Disaster response interface prototype with simulated data |
+| [SpendWise](https://github.com/riceandcode/student-budget-tracker) | Student expense tracking with React and TypeScript |
+| [FestDesk](https://github.com/riceandcode/EVENT-2) | Campus event registration prototype |
+| [ContactHub](https://github.com/riceandcode/CSE326_CA) | Browser-based contact management |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/about?username=riceandcode&theme=satan&mode=light" />
-    <img src="https://www.gitskins.com/api/section/about?username=riceandcode&theme=satan" alt="riceandcode about section" />
-  </picture>
-</p>
+## Technologies I'm exploring
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=riceandcode&theme=satan&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stack?username=riceandcode&theme=satan" alt="riceandcode stack section" />
-  </picture>
-</p>
+Python · JavaScript · TypeScript · HTML · CSS · React · Streamlit · TensorFlow · PyQt6 · Git
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=riceandcode&theme=satan&mode=light" />
-    <img src="https://www.gitskins.com/api/section/stats?username=riceandcode&theme=satan" alt="riceandcode stats section" />
-  </picture>
-</p>
+## Current focus
 
+Building usable interfaces, improving project documentation, and learning reliable application architecture.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=riceandcode&theme=satan&mode=light" />
-    <img src="https://www.gitskins.com/api/section/projects?username=riceandcode&theme=satan" alt="riceandcode projects section" />
-  </picture>
-</p>
+Most projects are educational prototypes; see each repository for setup and limitations.
 
-<!-- Sections: Header, About Me, Skills, GitHub Stats, Projects -->
+[Explore all repositories](https://github.com/riceandcode?tab=repositories)
